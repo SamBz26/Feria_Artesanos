@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crud Basico</title>
+    <link rel="stylesheet" href="style.css"> <!-- Vincula el archivo CSS para estilos -->
+</head>
+<body>
+    <nav>
+        <h1>Ventas en las ferias</h1>
+        <p>Aqui Todos los artesanos podran consultar los clientes y los productos que han vendido/p>
+    </nav>
+
+    <h2>Ventas realizadas</h2>   
+        <!--Crear tabla para añadir la tabla ventas !-->
+        <!-- darle bordes-->
+        <!-- Crear una id para añadir las id, nombres, productos y precio de la base de datos-->
+        <table id="tablaartesanos" border="1">
+            <thead>
+                <tr>
+                    <th>ID</th> 
+                    <th>Nombre del Artesano</th>
+                    <th>Telefono</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Aquí se agregarán las filas de ventas dinámicamente -->
+            </tbody>
+        </table>
+
+                <table id="tablaproductos" border="1">
+            <thead>
+                <tr>
+                    <th>ID</th> 
+                    <th>Nombre del Producto</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Aquí se agregarán las filas de productos dinámicamente -->
+            </tbody>
+        </table>
+
+                <table id="tablaventas" border="1">
+            <thead>
+                <tr>
+                    <th>ID</th> 
+                    <th>Fecha de ventas</th>
+                    <th>Artesanos</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Aquí se agregarán las filas de productos dinámicamente -->
+            </tbody>
+        </table>
+
+                <table id="tabladetalleventas" border="1">
+            <thead>
+                <tr>
+                    <th>ID</th> 
+                    <th>Precio</th>
+                    <th>ID_Producto</th>
+                    <th>ID_Venta</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Aquí se agregarán las filas de productos dinámicamente -->
+            </tbody>
+        </table>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
